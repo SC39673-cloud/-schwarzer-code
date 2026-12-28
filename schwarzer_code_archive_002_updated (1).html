@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCHWARZER CODE // ARCHIVE 002</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 16px;
+      background: #080808;
+      color: #e8e8e8;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    main {
+      width: min(760px, 100%);
+      min-height: 820px;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #555;
+      padding: 42px clamp(22px, 6vw, 58px);
+      background:
+        linear-gradient(135deg, transparent 49.8%, #242424 50%, transparent 50.2%),
+        #0b0b0b;
+      text-align: center;
+    }
+    .corner { position: absolute; width: 42px; height: 42px; border-color: #aaa; opacity: .75; }
+    .tl { top: 16px; left: 16px; border-top: 1px solid; border-left: 1px solid; }
+    .tr { top: 16px; right: 16px; border-top: 1px solid; border-right: 1px solid; }
+    .bl { bottom: 16px; left: 16px; border-bottom: 1px solid; border-left: 1px solid; }
+    .br { bottom: 16px; right: 16px; border-bottom: 1px solid; border-right: 1px solid; }
+    .eyebrow { font: 11px/1.6 monospace; letter-spacing: .38em; color: #aaa; }
+    h1 { margin: 12px 0 8px; font-size: clamp(30px, 7vw, 48px); font-weight: 400; letter-spacing: .16em; }
+    .rule { width: 74px; height: 1px; background: #888; margin: 24px auto; }
+    .intro { font-size: 15px; line-height: 1.8; letter-spacing: .04em; color: #c8c8c8; }
+    .tree { width: min(420px, 100%); height: 365px; margin: 18px auto 10px; display: block; }
+    .caption { font: 11px monospace; letter-spacing: .3em; color: #888; }
+    .cipher {
+      margin: 30px auto 0;
+      padding: 22px 14px;
+      min-height: 118px;
+      max-width: 500px;
+      border: 1px solid #454545;
+      color: #d7d7d7;
+      font: 15px/1.9 monospace;
+      letter-spacing: .12em;
+      white-space: pre-line;
+    }
+    footer { margin-top: 28px; color: #777; font: 10px monospace; letter-spacing: .22em; }
+    @media (max-width: 480px) { main { min-height: 760px; padding-top: 36px; } .tree { height: 320px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="corner tl"></span><span class="corner tr"></span>
+    <span class="corner bl"></span><span class="corner br"></span>
+    <div class="eyebrow">S.C. / SYSTEM ARCHIVE</div>
+    <h1>SCHWARZER CODE</h1>
+    <div class="rule"></div>
+    <div class="intro">DER BAUM<br> Nicht jeder Weg führt zum Licht.</div>
+
+    <svg class="tree" viewBox="0 0 420 365" role="img" aria-label="Абстрактное дерево с разветвлёнными корнями">
+      <g fill="none" stroke="#d0d0d0" stroke-width="1.25" opacity=".9">
+        <path d="M210 265 L210 105 M210 155 L165 105 L128 58 M165 105 L174 55 L164 25 M210 175 L260 118 L294 70 M260 118 L270 62 L300 34 M210 135 L226 82 L220 42 M210 195 L150 160 L112 132 M210 205 L270 168 L318 145"/>
+        <path d="M210 265 C205 290 184 307 164 330 M210 265 C222 292 247 308 270 337 M210 270 C199 305 198 324 198 350 M210 272 C229 298 228 326 236 352 M210 276 C174 288 145 294 119 315 M210 278 C249 285 282 292 310 315"/>
+        <path d="M128 58 L96 48 M164 25 L146 10 M294 70 L328 55 M300 34 L328 18 M220 42 L236 16 M112 132 L82 124 M318 145 L350 135"/>
+        <path d="M210 265 L210 350" stroke="#777"/>
+      </g>
+      <g fill="#d0d0d0">
+        <circle cx="210" cy="104" r="2.4"/><circle cx="128" cy="58" r="2"/><circle cx="164" cy="25" r="2"/>
+        <circle cx="294" cy="70" r="2"/><circle cx="300" cy="34" r="2"/><circle cx="220" cy="42" r="2"/>
+      </g>
+      <path d="M60 352 H360" stroke="#555" stroke-width="1"/>
+    </svg>
+
+    <div class="caption">DIE WURZELN BEWAHREN DIE ANTWORT</div>
+    <div class="cipher">GHU VFKOXHVVHO
+OLHJW LQ GHQ
+ZXUCHOQ.</div>
+    <footer>ARCHIVE 002 // CAESAR +3</footer>
+  </main>
+<!--
+S.C. // VERBORGENE STUFE
+
+https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B9_%D0%BA%D1%80%D0%B5%D1%81%D1%82
+
+finde das Datum der Institution und füge die Zahlen zusammen
+-->
+</body>
+</html>
